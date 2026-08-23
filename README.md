@@ -2,7 +2,7 @@
 
 #### About me
 
-- 🎓 Master’s Student in **Computer Engineering** & 🔬 **Junior Researcher** at [IPLeiria](<https://www.ipleiria.pt>)
+- 🎓 Master’s Student in **Computer Engineering** & 🔬 **Researcher** at [ULO](<https://www.ipleiria.pt>)
 - ⚙️ I navigate from `{` to `}` fighting `;` to turn ideas into working code
 - 💬 `ping` me about **music**, **cars**, **Linux**, **photography**, or **coffee recommendations**
 
